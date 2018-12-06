@@ -1,4 +1,4 @@
-
+<img src="https://i.imgur.com/Mobydfp.png" alt="MeetingApp imagem" height="500" width="1000"/>
 
 O aplicativo em questão foi pensado e desenvolvido na disciplina de Linguagens de Programação da UnB. O objetivo do projeto foi a criação de uma “plataforma de mineração de pessoas” baseada em gostos pessoais em comum. Para isso foi necessário o desenvolvimento de formulários (para coleta de informações)e de um módulo de autenticação de usuários (para controle de usuários), a criação de sistemas de busca baseados em SQL (para pesquisas), Servidor de dados (API que liga o banco de dados aos serviços), banco de dados, entre a execução de outros serviços adicionais.
 
